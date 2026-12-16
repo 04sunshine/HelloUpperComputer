@@ -34,6 +34,7 @@
             this.lblTempResult = new System.Windows.Forms.Label();
             this.lstResult = new System.Windows.Forms.ListBox();
             this.btnRunLoop = new System.Windows.Forms.Button();
+            this.btnArray = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // lblMessage
@@ -47,7 +48,7 @@
             // 
             // btnHello
             // 
-            this.btnHello.Location = new System.Drawing.Point(224, 97);
+            this.btnHello.Location = new System.Drawing.Point(203, 88);
             this.btnHello.Name = "btnHello";
             this.btnHello.Size = new System.Drawing.Size(94, 38);
             this.btnHello.TabIndex = 1;
@@ -77,9 +78,9 @@
             // 
             this.lstResult.FormattingEnabled = true;
             this.lstResult.ItemHeight = 18;
-            this.lstResult.Location = new System.Drawing.Point(371, 75);
+            this.lstResult.Location = new System.Drawing.Point(324, 7);
             this.lstResult.Name = "lstResult";
-            this.lstResult.Size = new System.Drawing.Size(120, 94);
+            this.lstResult.Size = new System.Drawing.Size(192, 148);
             this.lstResult.TabIndex = 4;
             // 
             // btnRunLoop
@@ -92,11 +93,22 @@
             this.btnRunLoop.UseVisualStyleBackColor = true;
             this.btnRunLoop.Click += new System.EventHandler(this.btnRunLoop_Click);
             // 
+            // btnArray
+            // 
+            this.btnArray.Location = new System.Drawing.Point(44, 255);
+            this.btnArray.Name = "btnArray";
+            this.btnArray.Size = new System.Drawing.Size(151, 35);
+            this.btnArray.TabIndex = 6;
+            this.btnArray.Text = "分析温度数据";
+            this.btnArray.UseVisualStyleBackColor = true;
+            this.btnArray.Click += new System.EventHandler(this.btnArray_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 18F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnArray);
             this.Controls.Add(this.btnRunLoop);
             this.Controls.Add(this.lstResult);
             this.Controls.Add(this.lblTempResult);
@@ -119,6 +131,7 @@
         private System.Windows.Forms.Label lblTempResult;
         private System.Windows.Forms.ListBox lstResult;
         private System.Windows.Forms.Button btnRunLoop;
+        private System.Windows.Forms.Button btnArray;
     }
 }
 

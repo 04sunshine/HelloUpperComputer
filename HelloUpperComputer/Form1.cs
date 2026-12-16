@@ -75,5 +75,43 @@ namespace HelloUpperComputer
             }
 
         }
+
+        private void btnArray_Click(object sender, EventArgs e)
+        {
+            lstResult.Items.Clear();
+
+            double[] temps = new double[] { 72.5, 85.0, 79.5, 92.3, 68.0 };
+
+            double maxTemp = temps[0];
+            double sum = 0;
+            int alarmCount = 0;
+
+            for (int i = 0; i < temps.Length; i++)
+            {
+                sum = sum + temps[i];
+
+                if (temps[i] > maxTemp)
+                {
+                    maxTemp = temps[i];
+                }
+
+                if (temps[i] > 80)
+                {
+                    alarmCount = alarmCount + 1;
+                }
+
+                lstResult.Items.Add("传感器" + (i + 1) + "：" + temps[i] + "℃");
+            }
+
+            double average = sum / temps.Length;
+
+            lstResult.Items.Add("最高温度：" + maxTemp + "℃");
+            lstResult.Items.Add("报警个数：" + alarmCount);
+            lstResult.Items.Add("平均温度：" + average.ToString("F1") + "℃");
+            List<double> tempList = new List<double>(temps);
+            tempList.Add(88.8);
+            lstResult.Items.Add("加入新读数后共" + tempList.Count + "个");
+            lstResult.Items.Add("最新读数：" + tempList[tempList.Count - 1] + "℃");
+        }
     }
 }
