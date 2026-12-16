@@ -32,6 +32,8 @@
             this.btnHello = new System.Windows.Forms.Button();
             this.txtTemp = new System.Windows.Forms.TextBox();
             this.lblTempResult = new System.Windows.Forms.Label();
+            this.lstResult = new System.Windows.Forms.ListBox();
+            this.btnRunLoop = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // lblMessage
@@ -39,7 +41,7 @@
             this.lblMessage.AutoSize = true;
             this.lblMessage.Location = new System.Drawing.Point(83, 108);
             this.lblMessage.Name = "lblMessage";
-            this.lblMessage.Size = new System.Drawing.Size(120, 27);
+            this.lblMessage.Size = new System.Drawing.Size(80, 18);
             this.lblMessage.TabIndex = 0;
             this.lblMessage.Text = "还没点击";
             // 
@@ -71,11 +73,32 @@
             this.lblTempResult.TabIndex = 3;
             this.lblTempResult.Text = "请输入温度";
             // 
+            // lstResult
+            // 
+            this.lstResult.FormattingEnabled = true;
+            this.lstResult.ItemHeight = 18;
+            this.lstResult.Location = new System.Drawing.Point(371, 75);
+            this.lstResult.Name = "lstResult";
+            this.lstResult.Size = new System.Drawing.Size(120, 94);
+            this.lstResult.TabIndex = 4;
+            // 
+            // btnRunLoop
+            // 
+            this.btnRunLoop.Location = new System.Drawing.Point(359, 180);
+            this.btnRunLoop.Name = "btnRunLoop";
+            this.btnRunLoop.Size = new System.Drawing.Size(157, 41);
+            this.btnRunLoop.TabIndex = 5;
+            this.btnRunLoop.Text = "生成电机状态";
+            this.btnRunLoop.UseVisualStyleBackColor = true;
+            this.btnRunLoop.Click += new System.EventHandler(this.btnRunLoop_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 18F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnRunLoop);
+            this.Controls.Add(this.lstResult);
             this.Controls.Add(this.lblTempResult);
             this.Controls.Add(this.txtTemp);
             this.Controls.Add(this.btnHello);
@@ -94,6 +117,8 @@
         private System.Windows.Forms.Button btnHello;
         private System.Windows.Forms.TextBox txtTemp;
         private System.Windows.Forms.Label lblTempResult;
+        private System.Windows.Forms.ListBox lstResult;
+        private System.Windows.Forms.Button btnRunLoop;
     }
 }
 

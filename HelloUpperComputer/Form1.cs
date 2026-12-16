@@ -7,6 +7,7 @@ using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Timers;
 using System.Windows.Forms;
 
 namespace HelloUpperComputer
@@ -50,6 +51,29 @@ namespace HelloUpperComputer
                 lblTempResult.Text = "温度正常";
                 lblTempResult.ForeColor = Color.Green;
             }
+        }
+
+        private void btnRunLoop_Click(object sender, EventArgs e)
+        {
+            lstResult.Items.Clear();
+
+            int motorCount = 8;
+
+            for (int i = 1; i <= motorCount; i++)
+            {
+                string status;
+
+                if (i == 6)
+                {
+                    status = "故障";
+                }
+                else
+                {
+                    status = "运行中";
+                }
+                lstResult.Items.Add("电机" + 1 +  ":" + status);
+            }
+
         }
     }
 }
